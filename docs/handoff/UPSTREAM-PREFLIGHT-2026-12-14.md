@@ -4,7 +4,7 @@
 
 Upstream establishment is complete. The maintainer approved MIT licensing and Git sync of the complete inherited `main` history. The root [LICENSE](../../LICENSE) uses the 2026 `tvproductions` attribution from GZLite. The inherited [product proposal](../design/PRODUCT-PROPOSAL.md#identity) preserves the earlier license proposal as provenance.
 
-On resume, fetch `origin` and compare GitHub `main` with the local checkpoint. Read [Addendum 001](../design/ADDENDUM-001.md) before preparing any foundation work. The next decision is whether to authorize a bounded GZLite adoption assessment and foundation scope. If authorized, compare the existing seed with the selected GZLite release and present the proposed mapping for review before applying it. Begin with the original [onboarding handoff](ONBOARD.md) and [provenance archive](../provenance/ONBOARD-SUPPLEMENT.md).
+On resume, fetch `origin` and compare GitHub `main` with the local checkpoint. Read [Addendum 001](../design/ADDENDUM-001.md) and [Addendum 002](../design/ADDENDUM-002.md) before preparing any foundation work. The next decision is whether to authorize a bounded GZLite adoption assessment and foundation scope. If authorized, compare the existing seed with the selected GZLite release and present the proposed mapping for review before applying it. Begin with the original [onboarding handoff](ONBOARD.md) and [provenance archive](../provenance/ONBOARD-SUPPLEMENT.md).
 
 ## Addendum 001
 
@@ -19,6 +19,20 @@ Carry these directions into the foundation PRD, domain model, proposed roadmap, 
 ### Tactical
 
 The project owner issued the [original assignment](../provenance/ORIENTATION-AND-UPSTREAM-ESTABLISHMENT.md) on 2026-12-14 at 22:42 UTC and [Addendum 001](../design/ADDENDUM-001.md) at 22:58 UTC in the same session. The original message carried two identical copies of the assignment. The archive keeps one copy of its text and the full addendum. The addendum supersedes conflicting seed proposals while retaining the original assignment's scope and stop condition. The inherited rulebook, product proposal, decision register, and provenance files remain historical records. This local checkpoint records product direction and does not constitute ADR approval, implementation, starter adoption, or another publication.
+
+## Addendum 002
+
+### Strategic
+
+The project owner directed GZ-Requirements to use the established GovZero PRD discipline. The canonical PRD will own what the product must accomplish and why. The charter, rulebook, ADRs, architecture, roadmap, work packages, and verification artifacts retain their separate responsibilities.
+
+### Operational
+
+During authorized formation, review current authoritative GZLite and GovZero templates, skills, and examples before establishing the canonical PRD. Reconcile the [inherited product proposal](../design/PRODUCT-PROPOSAL.md) with the original assignment, onboarding, Addendum 001, and subsequent owner decisions. Use the PRD to demonstrate explicit intentions, stable requirement IDs, EARS, Gherkin, traceability, explicit assumptions, verifiable success conditions, and governed change. Maintain these practices manually until the tooling exists.
+
+### Tactical
+
+The [owner's addendum](../design/ADDENDUM-002.md) preserves the methodological direction as issued. The inherited product proposal remains at its original path as historical source material. The [original stop condition](../provenance/ORIENTATION-AND-UPSTREAM-ESTABLISHMENT.md#17-stop-condition) still governs. Starter adoption, PRD formation, architectural ratification, and implementation await separate authorization.
 
 ## Verified first publication
 
