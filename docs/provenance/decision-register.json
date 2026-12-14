@@ -1,0 +1,76 @@
+{
+  "status": "historical_proposals_not_ratified",
+  "date": "2026-12-14",
+  "decisions": [
+    {
+      "id": "mixed-notation",
+      "decision": "Seven-layer mixed notation approach",
+      "status": "user_endorsed_direction"
+    },
+    {
+      "id": "rulebook",
+      "decision": "Twenty-rule rulebook and skills",
+      "status": "user_requested_draft"
+    },
+    {
+      "id": "repo",
+      "decision": "Separate vertical discipline repository gz-requirements",
+      "status": "proposed"
+    },
+    {
+      "id": "package",
+      "decision": "Python package and CLI gzreq",
+      "status": "proposed"
+    },
+    {
+      "id": "prefix",
+      "decision": "gzr- skill prefix and seventh router",
+      "status": "proposed"
+    },
+    {
+      "id": "license",
+      "decision": "MIT",
+      "status": "proposed"
+    },
+    {
+      "id": "canon",
+      "decision": "JSON canonical requirement representation; native formal artifacts",
+      "status": "proposed"
+    },
+    {
+      "id": "architecture",
+      "decision": "Standalone; no owning consumer lifecycle or mandatory dependencies",
+      "status": "proposed"
+    },
+    {
+      "id": "formal",
+      "decision": "Proportional assurance separate from governance lanes",
+      "status": "proposed"
+    },
+    {
+      "id": "graph",
+      "decision": "Typed JSON trace graph initially",
+      "status": "proposed"
+    },
+    {
+      "id": "roadmap",
+      "decision": "0.1.0 through 1.0.0 milestones",
+      "status": "proposed"
+    },
+    {
+      "id": "starter",
+      "decision": "Actual skills-first starter alignment",
+      "status": "unverified"
+    },
+    {
+      "id": "approval",
+      "decision": "Human approval authority; no skill confers it",
+      "status": "proposed"
+    },
+    {
+      "id": "archive",
+      "decision": "Additive provenance archive, not automatic canon",
+      "status": "user_requested_deliverable"
+    }
+  ]
+}
