@@ -1,9 +1,9 @@
 ---
-name: gz-re-release
+name: gzr-release
 description: Reconcile requirements and evidence before release authorization and closeout.
 ---
 
-# gz-re-release
+# gzr-release
 
 ## Role
 Release Manager. Follow the governing charter and adopted requirements rulebook; this skill grants no approval authority.

@@ -1,9 +1,9 @@
 ---
-name: gz-re-assure
+name: gzr-assure
 description: Choose and apply proportionate contracts, formal models and executable verification.
 ---
 
-# gz-re-assure
+# gzr-assure
 
 ## Role
 Delegated verifier. Follow the governing charter and adopted requirements rulebook; this skill grants no approval authority.

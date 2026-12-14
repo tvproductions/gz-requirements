@@ -1,9 +1,9 @@
 ---
-name: gz-re-frame
+name: gzr-frame
 description: Frame a problem and elicit goals before normative requirements are written.
 ---
 
-# gz-re-frame
+# gzr-frame
 
 ## Role
 Creator. Follow the governing charter and adopted requirements rulebook; this skill grants no approval authority.

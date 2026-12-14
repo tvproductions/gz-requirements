@@ -1,9 +1,9 @@
 ---
-name: gz-re-challenge
+name: gzr-challenge
 description: Independently challenge requirements, assumptions, completeness and verification adequacy.
 ---
 
-# gz-re-challenge
+# gzr-challenge
 
 ## Role
 Adversary. Follow the governing charter and adopted requirements rulebook; this skill grants no approval authority.

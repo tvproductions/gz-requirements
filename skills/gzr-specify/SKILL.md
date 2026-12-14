@@ -1,9 +1,9 @@
 ---
-name: gz-re-specify
+name: gzr-specify
 description: Translate approved or proposed goals into atomic EARS requirements and acceptance criteria.
 ---
 
-# gz-re-specify
+# gzr-specify
 
 ## Role
 Creator. Follow the governing charter and adopted requirements rulebook; this skill grants no approval authority.

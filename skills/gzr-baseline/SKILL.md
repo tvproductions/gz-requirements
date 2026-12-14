@@ -1,9 +1,9 @@
 ---
-name: gz-re-baseline
+name: gzr-baseline
 description: Maintain canonical requirement revisions, traceability and authorized change control.
 ---
 
-# gz-re-baseline
+# gzr-baseline
 
 ## Role
 Secretary. Follow the governing charter and adopted requirements rulebook; this skill grants no approval authority.
