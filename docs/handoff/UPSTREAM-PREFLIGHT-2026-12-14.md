@@ -4,7 +4,7 @@
 
 Upstream establishment is complete. The maintainer approved MIT licensing and Git sync of the complete inherited `main` history. The root [LICENSE](../../LICENSE) uses the 2026 `tvproductions` attribution from GZLite. The inherited [product proposal](../design/PRODUCT-PROPOSAL.md#identity) preserves the earlier license proposal as provenance.
 
-On resume, fetch `origin` and compare GitHub `main` with the local checkpoint. Read [Addendum 001](../design/ADDENDUM-001.md) and [Addendum 002](../design/ADDENDUM-002.md) before preparing any foundation work. The next decision is whether to authorize a bounded GZLite adoption assessment and foundation scope. If authorized, compare the existing seed with the selected GZLite release and present the proposed mapping for review before applying it. Begin with the original [onboarding handoff](ONBOARD.md) and [provenance archive](../provenance/ONBOARD-SUPPLEMENT.md).
+On resume, fetch `origin` and compare GitHub `main` with the local checkpoint. Read [Addendum 001](../design/ADDENDUM-001.md), [Addendum 002](../design/ADDENDUM-002.md), and [Addendum 004](../design/ADDENDUM-004.md) before preparing any foundation work. The next decision is whether to authorize a bounded GZLite adoption assessment and foundation scope. If authorized, compare the existing seed with the selected GZLite release and present the proposed mapping for review before applying it. Begin with the original [onboarding handoff](ONBOARD.md) and [provenance archive](../provenance/ONBOARD-SUPPLEMENT.md).
 
 The owner requested a handoff and ordinary Git sync of the documentation checkpoint. At 23:05 UTC on 2026-12-14, before this handoff update, the worktree was clean and local `main` at `4004fc2a25c07d9fd3f5771c1ed7c88d50d26cd8` was one commit ahead of fetched `origin/main` at `86afb64a242ab5b8994728d36edfccf60932228e`. That commit records Addendum 002 and links it from the governing entry point and this handoff. The sync authorization covers those documentation changes and this resume record. Product formation, starter adoption, and implementation require their own authorization.
 
@@ -35,6 +35,20 @@ During authorized formation, review current authoritative GZLite and GovZero tem
 ### Tactical
 
 The [owner's addendum](../design/ADDENDUM-002.md) preserves the methodological direction as issued. The inherited product proposal remains at its original path as historical source material. The [original stop condition](../provenance/ORIENTATION-AND-UPSTREAM-ESTABLISHMENT.md#17-stop-condition) still governs. Starter adoption, PRD formation, architectural ratification, and implementation await separate authorization.
+
+## Addendum 004
+
+### Strategic
+
+The project owner placed architecture decision engineering and architecture management outside the product scope. GZ-Requirements retains responsibility for quality attribute scenarios, imposed constraints, and the identification of potentially architecturally significant requirements. The proposed future `gz-architecture` package is independent of GZ-Requirements development and use. The project continues to use its own ADRs under GZLite.
+
+### Operational
+
+During authorized formation, carry the architecture non-goals and typed external artifact references into the canonical PRD. The domain model should support relationships between requirements and externally owned ADRs, architecture descriptions, architectural drivers, and verification evidence. Preserve governance and architecture-tool independence, and keep the original architectural material available as provenance.
+
+### Tactical
+
+[Addendum 004](../design/ADDENDUM-004.md) preserves the owner's directive as issued. It cites Addendum 003, whose text was absent from the checkout and fetched `origin/main` when this direction was recorded. Reconcile that text with the other directives when available. The [original stop condition](../provenance/ORIENTATION-AND-UPSTREAM-ESTABLISHMENT.md#17-stop-condition) still governs product formation and implementation.
 
 ## Verified first publication
 
