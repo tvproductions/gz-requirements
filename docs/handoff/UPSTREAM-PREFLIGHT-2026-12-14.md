@@ -4,7 +4,21 @@
 
 Upstream establishment is complete. The maintainer approved MIT licensing and Git sync of the complete inherited `main` history. The root [LICENSE](../../LICENSE) uses the 2026 `tvproductions` attribution from GZLite. The inherited [product proposal](../design/PRODUCT-PROPOSAL.md#identity) preserves the earlier license proposal as provenance.
 
-On resume, fetch `origin` and compare GitHub `main` with local tracking. The next decision is whether to authorize a bounded GZLite adoption assessment and define the foundation scope. If authorized, compare the existing seed with the selected GZLite release and present the proposed mapping for review before applying it. Begin with the original [onboarding handoff](ONBOARD.md) and [provenance archive](../provenance/ONBOARD-SUPPLEMENT.md).
+On resume, fetch `origin` and compare GitHub `main` with the local checkpoint. Read [Addendum 001](../design/ADDENDUM-001.md) before preparing any foundation work. The next decision is whether to authorize a bounded GZLite adoption assessment and foundation scope. If authorized, compare the existing seed with the selected GZLite release and present the proposed mapping for review before applying it. Begin with the original [onboarding handoff](ONBOARD.md) and [provenance archive](../provenance/ONBOARD-SUPPLEMENT.md).
+
+## Addendum 001
+
+### Strategic
+
+The project owner made EARS and Gherkin foundational, designated Pydantic v2 a production dependency from the first domain-model implementation, and retained JSON as the canonical persisted representation. JSON Schema is a published contract for interoperability. GZLite governs development, and the product core must support GZLite, GZKit, and standalone use without importing either governance lifecycle. The seven-layer method still governs how assurance deepens with complexity and risk.
+
+### Operational
+
+Carry these directions into the foundation PRD, domain model, proposed roadmap, and architectural decision process. Model the five fundamental EARS patterns and design combined patterns explicitly. Resolve native Gherkin ownership, synchronization, and requirements-to-scenario-to-evidence traceability. Review the preferred Pydantic-to-JSON-Schema generation approach, including dialect, versioning, migration, stability, and drift checks. Account for runtime invariants that the published schema cannot express. A Gherkin execution framework and the final CLI signatures remain design decisions. Structural checks, semantic review, executable evidence, and human acceptance each retain their own purpose.
+
+### Tactical
+
+The project owner issued the [original assignment](../provenance/ORIENTATION-AND-UPSTREAM-ESTABLISHMENT.md) on 2026-12-14 at 22:42 UTC and [Addendum 001](../design/ADDENDUM-001.md) at 22:58 UTC in the same session. The original message carried two identical copies of the assignment. The archive keeps one copy of its text and the full addendum. The addendum supersedes conflicting seed proposals while retaining the original assignment's scope and stop condition. The inherited rulebook, product proposal, decision register, and provenance files remain historical records. This local checkpoint records product direction and does not constitute ADR approval, implementation, starter adoption, or another publication.
 
 ## Verified first publication
 
