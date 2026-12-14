@@ -1,0 +1,12 @@
+{
+  "status":"illustrative",
+  "goal":{"id":"GOAL-RELEASE-001@1","outcome":"Prevent authorization of candidates that fail mandatory gates","owner":"Release Manager"},
+  "context":{"machine":"Governance system","world":["Quality gate execution","Release authority"],"obstacle":"Gate evidence may be stale or missing","assumption":{"id":"ASM-GATE-001@1","statement":"Gate results are bound to a specific candidate revision","status":"unvalidated"}},
+  "requirement":"REQ-RELEASE-001@1",
+  "acceptance":{"id":"AC-RELEASE-001@1","given":["a release candidate with a failed mandatory gate"],"when":"authorization is requested for that candidate","then":["authorization is denied"]},
+  "verification":{"id":"VER-RELEASE-001@1","method":"automated acceptance test","status":"planned"},
+  "work_package":null,
+  "evidence":[],
+  "release_decision":null,
+  "open_questions":["What behavior is required for missing, stale or skipped gate results?","Is authorization revocable if evidence changes?","What trusted authority defines mandatory gates?"]
+}

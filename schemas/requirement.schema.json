@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GovZero requirement record (proposal v0.1.0)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "revision", "status", "owner", "origin", "goals", "pattern", "subject", "modality", "response", "priority", "acceptance", "verification"],
+  "properties": {
+    "id": {"type":"string","pattern":"^REQ-[A-Z0-9-]+$"},
+    "revision": {"type":"integer","minimum":1},
+    "status": {"enum":["proposed","approved","superseded","withdrawn"]},
+    "owner": {"type":"string","minLength":1},
+    "origin": {"type":"string","minLength":1},
+    "goals": {"$ref":"#/$defs/refs"},
+    "assumptions": {"$ref":"#/$defs/optionalRefs"},
+    "pattern": {"enum":["ubiquitous","event","state","unwanted","optional","combined"]},
+    "feature": {"type":"string","minLength":1},
+    "state": {"type":"string","minLength":1},
+    "trigger": {"type":"string","minLength":1},
+    "fault": {"type":"string","minLength":1},
+    "subject": {"type":"string","minLength":1},
+    "modality": {"enum":["SHALL","SHALL NOT"]},
+    "response": {"type":"string","minLength":1},
+    "priority": {"enum":["mandatory","optional"]},
+    "acceptance": {"$ref":"#/$defs/refs"},
+    "verification": {"$ref":"#/$defs/refs"},
+    "supersedes": {"type":"integer","minimum":1},
+    "approval_ref": {"type":"string","minLength":1}
+  },
+  "$defs": {
+    "optionalRefs": {"type":"array","uniqueItems":true,"items":{"type":"string","minLength":1}},
+    "refs": {"type":"array","minItems":1,"uniqueItems":true,"items":{"type":"string","minLength":1}}
+  },
+  "allOf": [
+    {"if":{"properties":{"pattern":{"const":"ubiquitous"}}},"then":{"not":{"anyOf":[{"required":["feature"]},{"required":["state"]},{"required":["trigger"]},{"required":["fault"]}]}}},
+    {"if":{"properties":{"pattern":{"const":"event"}}},"then":{"required":["trigger"],"not":{"anyOf":[{"required":["feature"]},{"required":["state"]},{"required":["fault"]}]}}},
+    {"if":{"properties":{"pattern":{"const":"state"}}},"then":{"required":["state"],"not":{"anyOf":[{"required":["feature"]},{"required":["trigger"]},{"required":["fault"]}]}}},
+    {"if":{"properties":{"pattern":{"const":"unwanted"}}},"then":{"required":["fault"],"not":{"anyOf":[{"required":["feature"]},{"required":["state"]},{"required":["trigger"]}]}}},
+    {"if":{"properties":{"pattern":{"const":"optional"}}},"then":{"required":["feature"],"not":{"anyOf":[{"required":["state"]},{"required":["trigger"]},{"required":["fault"]}]}}},
+    {"if":{"properties":{"pattern":{"const":"combined"}}},"then":{"anyOf":[{"required":["feature","state"]},{"required":["feature","trigger"]},{"required":["feature","fault"]},{"required":["state","trigger"]},{"required":["state","fault"]},{"required":["trigger","fault"]}],"not":{"required":["trigger","fault"]}}},
+    {"if":{"properties":{"status":{"const":"approved"}}},"then":{"required":["approval_ref"]}}
+  ]
+}

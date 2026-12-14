@@ -1,0 +1,17 @@
+{
+  "id":"REQ-RELEASE-001",
+  "revision":1,
+  "status":"proposed",
+  "owner":"Release Manager",
+  "origin":"Illustrative release integrity goal; not ratified",
+  "goals":["GOAL-RELEASE-001@1"],
+  "assumptions":["ASM-GATE-001@1"],
+  "pattern":"unwanted",
+  "fault":"any mandatory quality gate for the candidate has failed",
+  "subject":"the governance system",
+  "modality":"SHALL",
+  "response":"deny release authorization for that candidate",
+  "priority":"mandatory",
+  "acceptance":["AC-RELEASE-001@1"],
+  "verification":["VER-RELEASE-001@1"]
+}
