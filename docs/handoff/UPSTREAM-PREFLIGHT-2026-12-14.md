@@ -6,6 +6,8 @@ Upstream establishment is complete. The maintainer approved MIT licensing and Gi
 
 On resume, fetch `origin` and compare GitHub `main` with the local checkpoint. Read [Addendum 001](../design/ADDENDUM-001.md) and [Addendum 002](../design/ADDENDUM-002.md) before preparing any foundation work. The next decision is whether to authorize a bounded GZLite adoption assessment and foundation scope. If authorized, compare the existing seed with the selected GZLite release and present the proposed mapping for review before applying it. Begin with the original [onboarding handoff](ONBOARD.md) and [provenance archive](../provenance/ONBOARD-SUPPLEMENT.md).
 
+The owner requested a handoff and ordinary Git sync of the documentation checkpoint. At 23:05 UTC on 2026-12-14, before this handoff update, the worktree was clean and local `main` at `4004fc2a25c07d9fd3f5771c1ed7c88d50d26cd8` was one commit ahead of fetched `origin/main` at `86afb64a242ab5b8994728d36edfccf60932228e`. That commit records Addendum 002 and links it from the governing entry point and this handoff. The sync authorization covers those documentation changes and this resume record. Product formation, starter adoption, and implementation require their own authorization.
+
 ## Addendum 001
 
 ### Strategic
